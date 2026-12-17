@@ -59,16 +59,16 @@
 </div>
 
 <!--START_SECTION:activity-->
-1. ℹ️ Labeled PR [#1276](https://github.com/ZcashFoundation/zinder/pull/1276) in [ZcashFoundation/zinder](https://github.com/ZcashFoundation/zinder)
-2. ℹ️ Labeled PR [#1276](https://github.com/ZcashFoundation/zinder/pull/1276) in [ZcashFoundation/zinder](https://github.com/ZcashFoundation/zinder)
-3. ℹ️ Labeled PR [#1276](https://github.com/ZcashFoundation/zinder/pull/1276) in [ZcashFoundation/zinder](https://github.com/ZcashFoundation/zinder)
-4. 💪 Opened PR [#1276](https://github.com/ZcashFoundation/zinder/pull/1276) in [ZcashFoundation/zinder](https://github.com/ZcashFoundation/zinder)
-5. ℹ️ Labeled PR [#1275](https://github.com/ZcashFoundation/zinder/pull/1275) in [ZcashFoundation/zinder](https://github.com/ZcashFoundation/zinder)
-6. ℹ️ Labeled PR [#1275](https://github.com/ZcashFoundation/zinder/pull/1275) in [ZcashFoundation/zinder](https://github.com/ZcashFoundation/zinder)
-7. ℹ️ Labeled PR [#1275](https://github.com/ZcashFoundation/zinder/pull/1275) in [ZcashFoundation/zinder](https://github.com/ZcashFoundation/zinder)
-8. 💪 Opened PR [#1275](https://github.com/ZcashFoundation/zinder/pull/1275) in [ZcashFoundation/zinder](https://github.com/ZcashFoundation/zinder)
-9. ℹ️ Labeled PR [#1274](https://github.com/ZcashFoundation/zinder/pull/1274) in [ZcashFoundation/zinder](https://github.com/ZcashFoundation/zinder)
-10. ℹ️ Labeled PR [#1274](https://github.com/ZcashFoundation/zinder/pull/1274) in [ZcashFoundation/zinder](https://github.com/ZcashFoundation/zinder)
+1. 🎉 Merged PR [#12915](https://github.com/ZcashFoundation/zebra/pull/12915) in [ZcashFoundation/zebra](https://github.com/ZcashFoundation/zebra)
+2. 💪 Opened PR [#12919](https://github.com/ZcashFoundation/zebra/pull/12919) in [ZcashFoundation/zebra](https://github.com/ZcashFoundation/zebra)
+3. ℹ️ Labeled issue [#1173](https://github.com/ZcashFoundation/zinder/issues/1173) in [ZcashFoundation/zinder](https://github.com/ZcashFoundation/zinder)
+4. ℹ️ Labeled issue [#1173](https://github.com/ZcashFoundation/zinder/issues/1173) in [ZcashFoundation/zinder](https://github.com/ZcashFoundation/zinder)
+5. ℹ️ Labeled issue [#1172](https://github.com/ZcashFoundation/zinder/issues/1172) in [ZcashFoundation/zinder](https://github.com/ZcashFoundation/zinder)
+6. ℹ️ Labeled issue [#1172](https://github.com/ZcashFoundation/zinder/issues/1172) in [ZcashFoundation/zinder](https://github.com/ZcashFoundation/zinder)
+7. ℹ️ Labeled issue [#1170](https://github.com/ZcashFoundation/zinder/issues/1170) in [ZcashFoundation/zinder](https://github.com/ZcashFoundation/zinder)
+8. ℹ️ Labeled issue [#1170](https://github.com/ZcashFoundation/zinder/issues/1170) in [ZcashFoundation/zinder](https://github.com/ZcashFoundation/zinder)
+9. ℹ️ Labeled issue [#1169](https://github.com/ZcashFoundation/zinder/issues/1169) in [ZcashFoundation/zinder](https://github.com/ZcashFoundation/zinder)
+10. ℹ️ Labeled issue [#1169](https://github.com/ZcashFoundation/zinder/issues/1169) in [ZcashFoundation/zinder](https://github.com/ZcashFoundation/zinder)
 <!--END_SECTION:activity-->
 
 </details>
