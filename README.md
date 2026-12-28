@@ -59,16 +59,16 @@
 </div>
 
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#11](https://github.com/gustavovalverde/zpay/pull/11) in [gustavovalverde/zpay](https://github.com/gustavovalverde/zpay)
-2. 💪 Opened PR [#11](https://github.com/gustavovalverde/zpay/pull/11) in [gustavovalverde/zpay](https://github.com/gustavovalverde/zpay)
-3. ℹ️ Labeled issue [#1583](https://github.com/ZcashFoundation/zinder/issues/1583) in [ZcashFoundation/zinder](https://github.com/ZcashFoundation/zinder)
-4. ℹ️ Labeled issue [#1583](https://github.com/ZcashFoundation/zinder/issues/1583) in [ZcashFoundation/zinder](https://github.com/ZcashFoundation/zinder)
-5. ℹ️ Labeled issue [#1583](https://github.com/ZcashFoundation/zinder/issues/1583) in [ZcashFoundation/zinder](https://github.com/ZcashFoundation/zinder)
-6. ℹ️ Labeled issue [#1583](https://github.com/ZcashFoundation/zinder/issues/1583) in [ZcashFoundation/zinder](https://github.com/ZcashFoundation/zinder)
-7. ℹ️ Labeled issue [#1583](https://github.com/ZcashFoundation/zinder/issues/1583) in [ZcashFoundation/zinder](https://github.com/ZcashFoundation/zinder)
-8. ℹ️ Labeled issue [#1583](https://github.com/ZcashFoundation/zinder/issues/1583) in [ZcashFoundation/zinder](https://github.com/ZcashFoundation/zinder)
-9. ❗ Opened issue [#1583](https://github.com/ZcashFoundation/zinder/issues/1583) in [ZcashFoundation/zinder](https://github.com/ZcashFoundation/zinder)
-10. ℹ️ Labeled issue [#1582](https://github.com/ZcashFoundation/zinder/issues/1582) in [ZcashFoundation/zinder](https://github.com/ZcashFoundation/zinder)
+1. 🎉 Merged PR [#1594](https://github.com/ZcashFoundation/zinder/pull/1594) in [ZcashFoundation/zinder](https://github.com/ZcashFoundation/zinder)
+2. 🎉 Merged PR [#1593](https://github.com/ZcashFoundation/zinder/pull/1593) in [ZcashFoundation/zinder](https://github.com/ZcashFoundation/zinder)
+3. 💪 Opened PR [#1594](https://github.com/ZcashFoundation/zinder/pull/1594) in [ZcashFoundation/zinder](https://github.com/ZcashFoundation/zinder)
+4. 💪 Opened PR [#1593](https://github.com/ZcashFoundation/zinder/pull/1593) in [ZcashFoundation/zinder](https://github.com/ZcashFoundation/zinder)
+5. 🎉 Merged PR [#4](https://github.com/indexa-labs/odoo-timbro/pull/4) in [indexa-labs/odoo-timbro](https://github.com/indexa-labs/odoo-timbro)
+6. 💪 Opened PR [#4](https://github.com/indexa-labs/odoo-timbro/pull/4) in [indexa-labs/odoo-timbro](https://github.com/indexa-labs/odoo-timbro)
+7. 🎉 Merged PR [#4](https://github.com/indexa-labs/odoo-dominicana/pull/4) in [indexa-labs/odoo-dominicana](https://github.com/indexa-labs/odoo-dominicana)
+8. 💪 Opened PR [#4](https://github.com/indexa-labs/odoo-dominicana/pull/4) in [indexa-labs/odoo-dominicana](https://github.com/indexa-labs/odoo-dominicana)
+9. 🎉 Merged PR [#3](https://github.com/indexa-labs/odoo-dominicana/pull/3) in [indexa-labs/odoo-dominicana](https://github.com/indexa-labs/odoo-dominicana)
+10. 🎉 Merged PR [#3](https://github.com/indexa-labs/odoo-timbro/pull/3) in [indexa-labs/odoo-timbro](https://github.com/indexa-labs/odoo-timbro)
 <!--END_SECTION:activity-->
 
 </details>
